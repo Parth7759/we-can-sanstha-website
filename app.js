@@ -1,0 +1,3 @@
+const menu=document.querySelector('.menu-btn');if(menu){menu.addEventListener('click',()=>document.querySelector('.nav').classList.toggle('menu-open'));}
+document.querySelectorAll('form[data-demo]').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();const out=form.querySelector('.form-result');if(out)out.textContent='Thank you! This is a demo form. Your details have not been submitted.';}));
+document.querySelectorAll('.amount').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.amount').forEach(x=>x.classList.remove('active'));btn.classList.add('active');}));
